@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albanian Traditions - Trashëgimi Shqiptare</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="cursor-follower" id="cursorFollower">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M20 4 L24 10 L30 9 L27 15 L33 18 L27 20 L33 22 L27 25 L30 31 L24 30 L20 36 L16 30 L10 31 L13 25 L7 22 L13 20 L7 18 L13 15 L10 9 L16 10 Z" fill="currentColor"/>
+        </svg>
+    </div>
+
+    <!-- LOADING SCREEN - KEPT EXACTLY THE SAME -->
+    <div id="digiflow-loading-screen">
+    <div class="loading-bg-circle loading-circle-1"></div>
+    <div class="loading-bg-circle loading-circle-2"></div>
+    <div class="loading-bg-circle loading-circle-3"></div>
+    
+    <div class="loading-particle"></div>
+    <div class="loading-particle"></div>
+    <div class="loading-particle"></div>
+    <div class="loading-particle"></div>
+
+    <div class="loading-logo-container">
+        <img class="loading-logo-image" src="Screenshot_2025-11-15_232301-removebg-preview.png" alt="logo Tradita Shqiptare">
+    </div>
+
+    <h1 class="loading-brand-name">Tradita Shqiptare – historia që na mban një</h1>
+
+    <div class="loading-animation">
+        <div class="loading-dot"></div>
+        <div class="loading-dot"></div>
+        <div class="loading-dot"></div>
+    </div>
+
+    <p class="loading-text">Duke u ngarkuar Traditat dhe Kultura Shqiptare...</p>
+
+    <div class="loading-progress-container">
+        <div class="loading-progress-bar" id="digiflowProgressBar"></div>
+    </div>
+
+    <p class="loading-percentage-text" id="digiflowPercentageText">Duke u ngarkuar… 0%</p>
+</div>
+
+
+    <!-- NAVBAR - KEPT EXACTLY THE SAME -->
+    <!-- Navbar Container -->
+<div class="navbar-container">
+    <nav class="navbar" id="navbar">
+        <!-- Logo Section -->
+        <div class="nav-logo-section">
+            <a href="#home" class="nav-logo-link">
+                <div class="logo-circle">
+                    <img class="navbar-logo" src="Screenshot_2025-11-15_232301-removebg-preview.png" alt="logo Tradita Shqiptare">
+                </div>
+            </a>
+        </div>
+        
+        <!-- Navigation Menu -->
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-item active">Kryefaqa</a></li>
+            <li><a href="#clothing" class="nav-item">Veshjet</a></li>
+            <li><a href="#dances" class="nav-item">Vallet</a></li>
+            <li><a href="#cuisine" class="nav-item">Gatimet</a></li>
+            <li><a href="#regions" class="nav-item">Rajonet</a></li>
+        </ul>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="mobileToggle" aria-label="Menu mobile">
+            <i class="fas fa-bars"></i>
+        </button>
+    </nav>
+</div>
+
+<!-- Back to Top Button -->
+<button class="back-to-top" id="backToTop" aria-label="Kthehu lart">
+    <i class="fas fa-arrow-up"></i>
+</button>
+
+
+    <!-- Completely redesigned hero with split-screen layout and parallax effects -->
+    <section class="hero" id="home">
+    <div class="hero-parallax-bg" id="heroParallaxBg"></div>
+    <div class="hero-split-layout">
+        <div class="hero-left">
+            <div class="hero-eagle-icon">
+                <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M50 10 L60 25 L75 22 L68 37 L82 45 L67 50 L82 55 L68 63 L75 78 L60 75 L50 90 L40 75 L25 78 L32 63 L18 55 L33 50 L18 45 L32 37 L25 22 L40 25 Z" fill="currentColor" opacity="0.1"/>
+                </svg>
+            </div>
+            <div class="hero-content-wrapper fade-in">
+                
+                <h1 class="hero-main-title">
+                    Trashëgimia<br>
+                    <span class="hero-title-gradient">e Gjallë</span>
+                    e Shqipërisë
+                </h1>
+                <p class="hero-text">
+                    Ku traditat e lashta valëviten me erërat e maleve,<br>
+                    dhe çdo fijë tregon një histori qëmbjeje dhe krenarie.
+                </p>
+                <div class="hero-stats">
+                    <div class="hero-stat-item">
+                        <div class="hero-stat-number">2000+</div>
+                        <div class="hero-stat-label">Vite Historie</div>
+                    </div>
+                    <div class="hero-stat-item">
+                        <div class="hero-stat-number">12</div>
+                        <div class="hero-stat-label">Vende UNESCO</div>
+                    </div>
+                    <div class="hero-stat-item">
+                        <div class="hero-stat-number">50+</div>
+                        <div class="hero-stat-label">Valle Tradicionale</div>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="#clothing" class="hero-btn-primary">
+                        Eksploro Traditat
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#regions" class="hero-btn-outline">
+                        <i class="fas fa-play-circle"></i>
+                        Shiko Historinë
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-right">
+            <div class="hero-image-stack">
+                <div class="hero-img hero-img-1 ">
+                    <img  src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Veshje Tradicionale Shqiptare">
+                </div>
+                <div class="hero-img hero-img-2 ">
+                    <img  src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Valle Shqiptare">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="hero-scroll-indicator">
+        <span>Shkrollo për të zbuluar</span>
+        <div class="scroll-line"></div>
+    </div>
+</section>
+
+
+    <!-- Redesigned clothing section with bento grid layout -->
+    <section class="section clothing-section" id="clothing">
+        <div class="section-bg-pattern"></div>
+        <div class="container">
+            <div class="section-header-modern fade-in-up">
+                <span class="section-tag">Veshjet Tradicionale</span>
+                <h2 class="section-heading">Historitë e Endura<br>të <span class="text-highlight">Paraardhësve Tanë</span></h2>
+                <p class="section-desc">
+                    Çdo thurje mbart shekuj tradite, çdo model tregon një histori identiteti
+                </p>
+            </div>
+            
+            
+                <div class="bento-item bento-large fade-in-up">
+                    <div class="bento-image">
+                        <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Veshja e Gegëve">
+                        <div class="bento-gradient"></div>
+                    </div>
+                    <div class="bento-content">
+                        <div class="bento-tag">Malet e Veriut</div>
+                        <h3 class="bento-title">Veshja Tradicionale e Gegëve</h3>
+                        <p class="bento-description">
+                            Qelesheja ikonike e bardhë prej leshti dhe xhevahiret e ndërlikuara prej argjendi përcaktojnë frymën kreshnike të maleve veriore të Shqipërisë. Çdo detaj i qëndisur përfaqëson nderin, familjen dhe kodin e thyerbesës.
+                        </p>
+                        <div class="bento-features">
+                            <span><i class="fas fa-check-circle"></i> Qeleshe e Bardhë</span>
+                            <span><i class="fas fa-check-circle"></i> Stoli Argjendi</span>
+                            <span><i class="fas fa-check-circle"></i> Xhaketë e Qëndisur</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-item bento-large fade-in-up" style="margin-top: 10px;">
+                    <div class="bento-image">
+                        <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Veshja e Gegëve">
+                        <div class="bento-gradient"></div>
+                    </div>
+                    <div class="bento-content">
+                        <div class="bento-tag">Malet e Veriut</div>
+                        <h3 class="bento-title">Veshja Tradicionale e Gegëve</h3>
+                        <p class="bento-description">
+                            Qelesheja ikonike e bardhë prej leshti dhe xhevahiret e ndërlikuara prej argjendi përcaktojnë frymën kreshnike të maleve veriore të Shqipërisë. Çdo detaj i qëndisur përcakton nderin, familjen dhe kodin e thyerbesës.
+                        </p>
+                        <div class="bento-features">
+                            <span><i class="fas fa-check-circle"></i> Qeleshe e Bardhë</span>
+                            <span><i class="fas fa-check-circle"></i> Stoli Argjendi</span>
+                            <span><i class="fas fa-check-circle"></i> Xhaketë e Qëndisur</span>
+                        </div>
+                    </div>
+                </div>
+                
+                
+                
+            
+        </div>
+    </section>
+
+    <!-- Completely redesigned dances section with immersive full-width layout -->
+    <section class="section dances-section-modern" id="dances">
+        <div class="dances-hero-bg">
+            <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Sfond i Valleve">
+            <div class="dances-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="dances-content-wrapper">
+                <div class="dances-text-content fade-in-up">
+                    <span class="dances-label">Tradita Popullore</span>
+                    <h2 class="dances-title">Ritmi i<br><span class="text-accent">Shpirtit Tonë</span></h2>
+                    <p class="dances-description">
+                        Për mijëra vjet, shqiptarët kanë shprehur gëzim, trishtim, dashuri dhe krenari përmes valleve. Vallea na bashkon në rrathë farefisnie, ku çdo hap jehon rrahjen e zemrës së kombit tonë.
+                    </p>
+                    <div class="dances-highlights">
+                        <div class="dance-highlight-card">
+                            <i class="fas fa-users-line"></i>
+                            <h4>Valle</h4>
+                            <p>Vallja e shenjtë rrethore që lidh komunitetet së bashku</p>
+                        </div>
+                        <div class="dance-highlight-card">
+                            <i class="fas fa-heart"></i>
+                            <h4>Pogonishte</h4>
+                            <p>Vallja romantike e çifteve nga lumenjtë e jugut</p>
+                        </div>
+                        <div class="dance-highlight-card">
+                            <i class="fas fa-fire"></i>
+                            <h4>Çameria</h4>
+                            <p>Vallje festive energjike me lëvizje të shpehta kërcimesh</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="dances-video-mockup fade-in-up" style="animation-delay: 0.2s">
+                    <div class="video-frame">
+    <video class="hero-video" controls poster="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg">
+        <source src="path-to-your-video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+    <div class="video-play-button">
+        <i class="fas fa-play"></i>
+    </div>
+</div>
+
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Redesigned cuisine section with magazine-style layout -->
+    <section class="section cuisine-section-modern" id="cuisine">
+        <div class="container-wide">
+            <div class="section-header-modern fade-in-up">
+                <span class="section-tag">Trashëgimia Kulinare</span>
+                <h2 class="section-heading">Shijet e Kaluara<br>Nga <span class="text-highlight">Brez në Brez</span></h2>
+            </div>
+
+            <div class="cuisine-magazine-layout">
+                <div class="cuisine-featured fade-in-up">
+                    <div class="cuisine-featured-image">
+                        <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Tavë Kosi">
+                        <div class="cuisine-featured-badge">
+                            <i class="fas fa-crown"></i>
+                            <span>Gatime Kombëtare</span>
+                        </div>
+                    </div>
+                    <div class="cuisine-featured-content">
+                        <h3 class="cuisine-featured-title">Tavë Kosi</h3>
+                        <p class="cuisine-featured-text">
+                            Një kryevepër e kuzhinës shqiptare — qengj i butë i pjekur ngadalë me oriz në një salcë kadifeje kos dhe vezë. Kjo pjatë mishëron ngrohtësinë e mikpritjes shqiptare dhe pasurinë e traditave tona kulinare. Shërbehet në dasma, festime dhe mbledhje familjere të dielave në të gjithë vendin.
+                        </p>
+                        <div class="cuisine-meta">
+                            <span><i class="fas fa-map-marker-alt"></i> Shqipëria Qendrore</span>
+                            <span><i class="fas fa-clock"></i> 2-3 orë përgatitje</span>
+                            <span><i class="fas fa-users"></i> Për 6-8 persona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cuisine-grid-modern">
+                    <div class="cuisine-card fade-in-up" style="animation-delay: 0.1s">
+                        <div class="cuisine-card-image">
+                            <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Byrek">
+                        </div>
+                        <div class="cuisine-card-content">
+                            <h4>Byrek</h4>
+                            <p>Bërxollë e shkrifët me shtresa të mbushura me spinaq, djathë ose mish — ushqimi i preferuar i mëngjeseve në Shqipëri.</p>
+                            <span class="cuisine-origin">Të Gjitha Rajonet</span>
+                        </div>
+                    </div>
+
+                    <div class="cuisine-card fade-in-up" style="animation-delay: 0.2s">
+                        <div class="cuisine-card-image">
+                            <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Fërgesë">
+                        </div>
+                        <div class="cuisine-card-content">
+                            <h4>Fërgesë</h4>
+                            <p>Një përzierje e shijshme me speca të pjekur, domate të freskëta dhe djathë kremoz — rehati në çdo kafshim.</p>
+                            <span class="cuisine-origin">Rajoni i Tiranës</span>
+                        </div>
+                    </div>
+
+                    <div class="cuisine-card fade-in-up" style="animation-delay: 0.3s">
+                        <div class="cuisine-card-image">
+                            <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Qofte">
+                        </div>
+                        <div class="cuisine-card-content">
+                            <h4>Qofte</h4>
+                            <p>Qofta me erëza malore të përsosura, të skuqura në flakë të hapur — një shije e vërtetë tradicionale.</p>
+                            <span class="cuisine-origin">Në Gjithë Vendin</span>
+                        </div>
+                    </div>
+
+                    <div class="cuisine-card fade-in-up" style="animation-delay: 0.4s">
+                        <div class="cuisine-card-image">
+                            <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Bakllava">
+                        </div>
+                        <div class="cuisine-card-content">
+                            <h4>Bakllava</h4>
+                            <p>Shtresa delikate të bërxollës së mbushur me arra të grimcuara dhe të përlyera me sherbet — një shijë e pastër për të shijuar.</p>
+                            <span class="cuisine-origin">Shqipëria e Jugut</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Seksioni i rilindur i rajoneve me paraqitje kartash interaktive -->
+    <section class="section regions-section-modern" id="regions">
+        <div class="regions-bg-texture"></div>
+        <div class="container">
+            <div class="section-header-modern fade-in-up">
+                <span class="section-tag">Peizazhe Kulturore</span>
+                <h2 class="section-heading">Katër Botë,<br><span class="text-highlight">Një Komb</span></h2>
+                <p class="section-desc">
+                    Nga majat alpine deri te brigjet e kaltëra, zbuloni bukurinë e larmishme që përcakton identitetin tonë
+                </p>
+            </div>
+
+            <div class="regions-modern-grid">
+                <div class="region-modern-card fade-in-up" style="animation-delay: 0.05s">
+                    <div class="region-modern-image">
+                        <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Highlandet e Veriut">
+                        <div class="region-modern-overlay"></div>
+                    </div>
+                    <div class="region-modern-content">
+                        <div class="region-modern-number">01</div>
+                        <h3 class="region-modern-title">Highlandet e Veriut</h3>
+                        <p class="region-modern-text">
+                    Alpet Shqiptare ngrihen madhështorisht, shtëpi e kodeve të lashta të nderit dhe legjendave të kreshnikëve malorë. Këtu, Kanuni ende jehon nëpër fshatrat prej guri ku mikpritja është e shenjtë.
+                        </p>
+                        <div class="region-modern-features">
+                            <span><i class="fas fa-mountain"></i> Alpet Shqiptare</span>
+                            <span><i class="fas fa-landmark"></i> Thethi & Valbona</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="region-modern-card fade-in-up" style="animation-delay: 0.1s">
+                    <div class="region-modern-image">
+                        <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Shqipëria Qendrore">
+                        <div class="region-modern-overlay"></div>
+                    </div>
+                    <div class="region-modern-content">
+                        <div class="region-modern-number">02</div>
+                        <h3 class="region-modern-title">Shqipëria Qendrore</h3>
+                        <p class="region-modern-text">
+                            Ku e shkuara takohet me të tashmen — energjia gjallë e Tiranës pulson pranë kështjellave të lashta. Kjo krahinë qendrore lidh traditën me modernitetin, duke krijuar qendrën dinamike kulturore të Shqipërisë.
+                        </p>
+                        <div class="region-modern-features">
+                            <span><i class="fas fa-city"></i> Tirana</span>
+                            <span><i class="fas fa-chess-rook"></i> Kalaja e Krujës</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="region-modern-card fade-in-up" style="animation-delay: 0.15s">
+                    <div class="region-modern-image">
+                        <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Rajonet e Jugut">
+                        <div class="region-modern-overlay"></div>
+                    </div>
+                    <div class="region-modern-content">
+                        <div class="region-modern-number">03</div>
+                        <h3 class="region-modern-title">Trashëgimia e Jugut</h3>
+                        <p class="region-modern-text">
+                            Qytete të mbrojtura nga UNESCO ngrihen nga kodrat si muze të gjallë. Gjirokastra dhe Berati ruajnë shekuj arkitekture osmane dhe qëndresë shqiptare nëpër rrugët e tyre me çakëll.
+                        </p>
+                        <div class="region-modern-features">
+                            <span><i class="fas fa-monument"></i> Vende UNESCO</span>
+                            <span><i class="fas fa-building"></i> Arkitekturë Guri</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="region-modern-card fade-in-up" style="animation-delay: 0.2s">
+                    <div class="region-modern-image">
+                        <img src="https://albanopedia.com/wp-content/uploads/2020/05/Bovilla.jpg" alt="Riviera Shqiptare">
+                        <div class="region-modern-overlay"></div>
+                    </div>
+                    <div class="region-modern-content">
+                        <div class="region-modern-number">04</div>
+                        <h3 class="region-modern-title">Riviera Shqiptare</h3>
+                        <p class="region-modern-text">
+                            Ujëra kristale përqafojnë fshatrat e lashtë bregdetar përgjatë Detit Jon të mahnitshëm. Ky breg parajsor shkrij bukurinë natyrore me shekuj traditash detare dhe simpati mesdhetare.
+                        </p>
+                        <div class="region-modern-features">
+                            <span><i class="fas fa-water"></i> Bregu Jon</span>
+                            <span><i class="fas fa-umbrella-beach"></i> Plazhe të Pastra</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer kept from original -->
+    <footer class="footer" id="albanianFooter">
+        <div class="footer-container">
+            
+                
+      
+
+            <div class="footer-middle">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                    <div class="footer-logo-placeholder">
+                        <img src="Screenshot_2025-11-15_232301-removebg-preview.png" width="70" height="70" alt="uupss , smth went wrong">
+                    </div>
+                    <span class="footer-logo-text">Trashëgimi Shqiptare</span>
+                </div>
+                <p class="footer-description">
+                    Preserving and celebrating Albanian cultural heritage<br>
+                    for future generations with pride and passion.
+                </p>
+
+            
+                </div>
+                <div class="footer-column">
+                    <h4 class="footer-nav-title">Navigation</h4>
+                    <ul class="footer-nav-links">
+                        <li><a href="#home" class="footer-nav-link">Home</a></li>
+                        <li><a href="#clothing" class="footer-nav-link">Traditional Clothing</a></li>
+                        <li><a href="#dances" class="footer-nav-link">Folk Dances</a></li>
+                        <li><a href="#cuisine" class="footer-nav-link">Cuisine</a></li>
+                        <li><a href="#regions" class="footer-nav-link">Regions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-nav-title">Resources</h4>
+                    <ul class="footer-nav-links">
+                        <li><a href="#" class="footer-nav-link">Cultural Events</a></li>
+                        <li><a href="#" class="footer-nav-link">History Timeline</a></li>
+                        <li><a href="#" class="footer-nav-link">Photo Gallery</a></li>
+                        <li><a href="#" class="footer-nav-link">Video Archive</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4 class="footer-contact-title">Contact</h4>
+                    <div>
+                        <div class="footer-contact-item">
+                            <div class="footer-contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <span>info@trashegimi.al</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <div class="footer-contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <span>+355 (69) 123-4567</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <div class="footer-contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <span>Tirana, Albania</span>
+                        </div>
+                    </div>
+                    <div class="footer-social-links">
+                        <a href="#" class="footer-social-link facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="footer-social-link instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer-social-link twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="footer-social-link youtube">
+                            <i class="fab fa-youtube"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2025 Trashëgimi Shqiptare. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#" class="footer-bottom-link">Privacy Policy</a>
+                    <a href="#" class="footer-bottom-link">Terms of Service</a>
+                    <a href="#" class="footer-bottom-link">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        const heroImages = document.querySelectorAll('.hero-image-stack img');
+
+function showHeroImages() {
+    heroImages.forEach(img => {
+        img.classList.add('loaded');
+    });
+}
+
+// Në fund të funksionit të loading screen-it
+setTimeout(() => {
+    loadingScreen.classList.add('loading-fade-out');
+    showHeroImages(); // shfaq imazhet vetëm pasi mbaron loading
+}, 200);
+
+    </script>
+</body>
+</html>
